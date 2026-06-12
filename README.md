@@ -59,6 +59,9 @@ Real-time messaging application built with MERN Stack and Socket.io.
 Repository:
 https://github.com/Biswadip125/Chat_App_Advanced
 
+Live Demo: 
+https://chat-app-mern-5li6.onrender.com
+
 #### WatchFlix
 
 Movie streaming platform clone powered by TMDB API.
@@ -67,6 +70,9 @@ Movie streaming platform clone powered by TMDB API.
 
 Repository:
 https://github.com/Biswadip125/WatchFlix
+
+Live Demo:
+https://watch-flix-ten.vercel.app/
 
 ### 📫 Connect With Me
 
