@@ -1,82 +1,44 @@
+<div align="center">
+
 # Hi there 👋, I'm Biswadip Chowdhury
+### Full Stack Developer | React Native + MERN
 
-## Full Stack Developer | React Native Developer
+**I took an app from 10 FPS to 40+ FPS ⚡ and I like making things feel fast.**
 
-I am a Full Stack Developer with professional experience building React Native mobile applications and MERN stack web solutions. I enjoy creating scalable applications, real-time communication systems, and user-focused mobile experiences.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/biswadipchowdhury)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:biswadipchowdhury114@gmail.com)
 
-### 🚀 About Me
+</div>
 
-* 📱 React Native Developer with production experience
-* 🌐 MERN Stack Developer
-* 💬 Built community and real-time chat features
-* 🔒 Worked on secure messaging and chat encryption
-* ⚡ Improved application performance from 10 FPS to 40+ FPS
-* 🤖 Currently exploring AI-powered applications
+## 🚀 What I do
+- 📱 Build **production React Native** apps
+- 💬 Ship **community and real-time chat** features
+- 🔒 Work on **secure messaging and chat encryption**
+- 🤖 Currently exploring **AI-powered applications**
 
-### 🛠️ Tech Stack
+## 📌 Featured Projects
 
-#### Frontend
+### 💬 Chat App
+Real-time messaging with Socket.io and JWT authentication.
 
-* React.js
-* Next.js
-* React Native
-* TypeScript
-* JavaScript
-* Tailwind CSS
-* Redux
+`React` `Node.js` `Express` `MongoDB` `Socket.io`
 
-#### Backend
+**[🔗 Live Demo](https://chat-app-mern-5li6.onrender.com)** · [💻 Code](https://github.com/Biswadip125/Chat_App_Advanced)
 
-* Node.js
-* Express.js
-* REST APIs
-* JWT Authentication
-* OAuth
-* Redis
+### 🎬 WatchFlix
+A movie streaming platform clone powered by the TMDB API.
 
-#### Databases
+`React` `Node.js` `MongoDB` `Tailwind CSS` `TMDB API`
 
-* MongoDB
-* PostgreSQL
-* SQLite
-* Prisma
+**[🔗 Live Demo](https://watch-flix-ten.vercel.app/)** · [💻 Code](https://github.com/Biswadip125/WatchFlix)
 
-#### Tools
+## 🛠️ Tech Stack
 
-* Git
-* GitHub
-* Postman
-* Supabase
+**Frontend & Mobile**<br>
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux)
 
-### 📌 Featured Projects
+**Backend & Databases**<br>
+![Backend](https://skillicons.dev/icons?i=nodejs,express,redis,mongodb,postgres,sqlite,prisma)
 
-#### Chat App
-
-Real-time messaging application built with MERN Stack and Socket.io.
-
-**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Socket.io, JWT
-
-Repository:
-https://github.com/Biswadip125/Chat_App_Advanced
-
-Live Demo: 
-https://chat-app-mern-5li6.onrender.com
-
-#### WatchFlix
-
-Movie streaming platform clone powered by TMDB API.
-
-**Tech Stack:** React.js, Node.js, MongoDB, Tailwind CSS, TMDB API
-
-Repository:
-https://github.com/Biswadip125/WatchFlix
-
-Live Demo:
-https://watch-flix-ten.vercel.app/
-
-### 📫 Connect With Me
-
-* GitHub: https://github.com/Biswadip125
-* LinkedIn: https://www.linkedin.com/in/biswadipchowdhury
-* Email: [biswadipchowdhury114@gmail.com](mailto:biswadipchowdhury114@gmail.com)
-
+**Tools**<br>
+![Tools](https://skillicons.dev/icons?i=git,github,postman,supabase)
